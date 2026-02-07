@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Political Promise Tracker (MVC)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div id="app-header">
+        <h1>ระบบติดตามคำสัญญานักการเมือง</h1>
+        <div id="user-info"></div>
+    </div>
+
+    <nav class="nav hidden" id="main-nav">
+        <button onclick="window.app.router('home')">หน้าแรก</button>
+        <button onclick="window.app.router('politicians')">ทำเนียบนักการเมือง</button>
+        <button class="logout" onclick="window.app.logout()">ออกจากระบบ</button>
+    </nav>
+
+    <div id="app-content"></div>
+</div>
+
+<script type="module" src="./js/controller.js"></script>
+
+</body>
+</html>
